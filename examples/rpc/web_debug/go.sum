@@ -61,6 +61,10 @@ github.com/goliatone/go-command v0.26.1 h1:uPjuGhYqTs5dqv7lTvGDHB/fGqQ+7KjeMp+4U
 github.com/goliatone/go-command v0.26.1/go.mod h1:r2aKJykCKZqYV7mYov7IlnVKzPRvwvGSMB88SaYEWM0=
 github.com/goliatone/go-composite-fs v0.3.0 h1:dM/iD097b7FWyMVduGpS9HK3Swig7FVNUWfIUs/hp7o=
 github.com/goliatone/go-composite-fs v0.3.0/go.mod h1:soZ1AneoCf50zh28NYag/HozxlvqgvmePsZo2tv1TRk=
+github.com/goliatone/go-crud v0.28.0 h1:pZjMdEIUw9fidZaCOxzy60XrgY5ZIRR/SG1V9h4wL90=
+github.com/goliatone/go-crud v0.28.0/go.mod h1:4x0PCWD/zW/aUpEYGa4gvzxikNckJNZcCjdxyFChDNk=
+github.com/goliatone/go-crud/rpc v0.28.0 h1:TBaNgN7lUpGe6gUofSF1DWnA97NgD+gUCZfRlQD8WHc=
+github.com/goliatone/go-crud/rpc v0.28.0/go.mod h1:fsPjAJ5iFm3PqfP4ciNw3aWItyrstQkqRAtIusJWG9g=
 github.com/goliatone/go-errors v0.12.0 h1:FI3FHJe+sogfD+MZJqx8OVGDJqav5PNq1xi1UAXjBwk=
 github.com/goliatone/go-errors v0.12.0/go.mod h1:LvR8nteHvrUTbS6N7Gm/2of9yRyyLoxIB4VFPk+wkVU=
 github.com/goliatone/go-masker v0.2.0 h1:M+Xx+AVJqTpNCQNPrPgVL6ft7oao5oT+/jQ+G8XCYVg=
