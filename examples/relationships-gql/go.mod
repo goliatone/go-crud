@@ -8,8 +8,8 @@ require (
 	github.com/gofiber/contrib/v3/websocket v1.2.9
 	github.com/gofiber/fiber/v3 v3.6.1
 	github.com/goliatone/go-auth v0.46.0
-	github.com/goliatone/go-crud v0.27.3
-	github.com/goliatone/go-crud/gql v0.27.3
+	github.com/goliatone/go-crud v0.28.0
+	github.com/goliatone/go-crud/gql v0.28.0
 	github.com/goliatone/go-persistence-bun v0.18.0
 	github.com/goliatone/go-repository-bun v0.18.1
 	github.com/goliatone/go-router v0.65.3

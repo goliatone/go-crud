@@ -1,18 +1,39 @@
 # Changelog
 
+# [0.28.0](https://github.com/goliatone/go-crud/compare/gql/v0.27.3...v0.28.0) - (2026-12-26)
+
+## <!-- 7 -->⚙️ Miscellaneous Tasks
+
+- Align Bun dependencies and publish release refs atomically ([01cfb26](https://github.com/goliatone/go-crud/commit/01cfb26d4c7a36bf166dc20c05c0d35faa75cde4))  - (goliatone)
+- Update deps ([808a743](https://github.com/goliatone/go-crud/commit/808a743a5bf956c1333633b0f98e363b84d93cf3))  - (goliatone)
+- Example update ([fb2c4cc](https://github.com/goliatone/go-crud/commit/fb2c4cc1662e265b42067a457eb15b1fc74633e0))  - (goliatone)
+- Update examples ([016ff59](https://github.com/goliatone/go-crud/commit/016ff5970cc3a1571b6515543387082f2e820266))  - (goliatone)
+
+# [gql/v0.27.3](https://github.com/goliatone/go-crud/compare/v0.27.3...gql/v0.27.3) - (2026-11-15)
+
+## <!-- 1 -->🐛 Bug Fixes
+
+- **gql:** Repair criteria and own subscription forwarding ([33217b5](https://github.com/goliatone/go-crud/commit/33217b5b33277aff3ed52fb59d092d47f67bdb4d))  - (goliatone)
+
+## <!-- 7 -->⚙️ Miscellaneous Tasks
+
+- Update examples ([184a713](https://github.com/goliatone/go-crud/commit/184a71339171632312e1f456a71449e751fca4ff))  - (goliatone)
+
 # [0.27.3](https://github.com/goliatone/go-crud/compare/v0.27.2...v0.27.3) - (2026-11-15)
 
-## Fixed
+## <!-- 1 -->🐛 Bug Fixes
 
-- Restore many-to-many and nested relationship includes across both Fiber majors.
-- Preserve sibling paths, metadata restrictions, filters and pagination.
-- Avoid nested inline-join races without changing transaction or connection ownership.
+- Repair relationship includes and qualify both Fiber adapters ([b98475e](https://github.com/goliatone/go-crud/commit/b98475eb6211ba299bcee4e35ab9de1ec38149d2))  - (goliatone)
 
-## Compatibility
+## <!-- 7 -->⚙️ Miscellaneous Tasks
 
-- Qualify native and generic Fiber v2/v3 adapters against go-router v0.65.3.
+- Update gitignore ([87c6b46](https://github.com/goliatone/go-crud/commit/87c6b46a289220ca8cb00242cb14107b6fdf6daf))  - (goliatone)
 
 # [0.27.2](https://github.com/goliatone/go-crud/compare/v0.27.1...v0.27.2) - (2026-10-29)
+
+## <!-- 13 -->📦 Bumps
+
+- Bump version: v0.27.2 ([e863418](https://github.com/goliatone/go-crud/commit/e86341870fbe6cc5670784ea4d943bb48bc51140))  - (goliatone)
 
 ## <!-- 7 -->⚙️ Miscellaneous Tasks
 
