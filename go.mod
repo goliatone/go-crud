@@ -8,7 +8,7 @@ require (
 	github.com/gofiber/fiber/v2 v2.52.13
 	github.com/gofiber/fiber/v3 v3.6.1
 	github.com/goliatone/go-errors v0.12.0
-	github.com/goliatone/go-repository-bun v0.16.2
+	github.com/goliatone/go-repository-bun v0.18.1
 	github.com/goliatone/go-router v0.65.3
 	github.com/goliatone/go-users v0.27.6
 	github.com/google/uuid v1.6.0

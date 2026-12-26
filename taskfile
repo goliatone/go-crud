@@ -1127,6 +1127,29 @@ function version:check {
     fi
 }
 
+# Resolve unpublished modules from this checkout. Keep temporary replacements
+# out of the release files, including when tidy fails.
+function _release:sync_crud() (
+    local dir=$1 tag=$2 root=$PWD tmp
+    local parent=github.com/goliatone/go-crud
+    cd "$dir" || exit 1
+    export GOWORK=off
+    tmp=$(mktemp -d) || exit 1
+    trap 'rm -f "$tmp/go.mod" "$tmp/go.sum"; rmdir "$tmp"' EXIT
+    cp go.mod go.sum "$tmp/" || exit 1
+    local mod="$tmp/go.mod"
+    go mod edit -modfile="$mod" -require="$parent@v$tag" -replace="$parent=$root" || exit 1
+    local sibling
+    for sibling in gql rpc; do
+        if grep -Eq "^[[:space:]]*(require[[:space:]]+)?$parent/$sibling[[:space:]]" go.mod; then
+            go mod edit -modfile="$mod" -require="$parent/$sibling@v$tag" -replace="$parent/$sibling=$root/$sibling" || exit 1
+        fi
+    done
+    go mod tidy -modfile="$mod" || exit 1
+    go mod edit -modfile="$mod" -dropreplace="$parent" -dropreplace="$parent/gql" -dropreplace="$parent/rpc" || exit 1
+    cp "$mod" "$tmp/go.sum" .
+)
+
 ##
 ## -----
 ##
@@ -1148,8 +1171,7 @@ function gql:sync {
         return 0
     fi
 
-    (cd gql && go mod edit -require=github.com/goliatone/go-crud@v${tag}) || return 1
-    (cd gql && go mod tidy) || return 1
+    _release:sync_crud "gql" "$tag"
 }
 
 ##
@@ -1173,8 +1195,7 @@ function rpc:sync {
         return 0
     fi
 
-    (cd rpc && go mod edit -require=github.com/goliatone/go-crud@v${tag}) || return 1
-    (cd rpc && go mod tidy) || return 1
+    _release:sync_crud "rpc" "$tag"
 }
 
 ## Synchronize example modules after updating the root, GQL and RPC versions.
@@ -1190,7 +1211,7 @@ function examples:sync {
     modules=$(_go:example_module_dirs) || return 1
     while IFS= read -r module; do
         [ -n "${module}" ] || continue
-        (cd "${module}" && go mod edit -require="github.com/goliatone/go-crud@v${tag}" && go mod tidy) || return 1
+        _release:sync_crud "$module" "$tag" || return 1
     done <<< "${modules}"
 }
 
@@ -1226,7 +1247,9 @@ function release {
 
     # Release commits are generated from a clean tracked tree. Untracked local
     # notes and artifacts are allowed because they are not part of the release.
-    if [ -n "$(git status --porcelain --untracked-files=no)" ]; then
+    local changes
+    changes=$(git status --porcelain --untracked-files=no) || return 1
+    if [ -n "$changes" ]; then
         echo "Tracked working tree changes are present; commit or stash them before release." >&2
         git status --short --untracked-files=no >&2
         return 1

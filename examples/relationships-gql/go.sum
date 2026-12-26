@@ -95,6 +95,8 @@ github.com/golang-jwt/jwt/v5 v5.3.0 h1:pv4AsKCKKZuqlgs5sUmn4x8UlGa0kEVt/puTpKx9v
 github.com/golang-jwt/jwt/v5 v5.3.0/go.mod h1:fxCRLWMO43lRc8nhHWY6LGqRcf+1gQWArsqaEUEa5bE=
 github.com/goliatone/go-auth v0.45.7 h1:RsIyghIQzP14icYWeDtpoZZoYaTjxgEVBXOTKSEeHlA=
 github.com/goliatone/go-auth v0.45.7/go.mod h1:o3Z4m2EejGmXeNVMjqlSX+X8Ixhw7VNLRCkLIuO0YSk=
+github.com/goliatone/go-auth v0.46.0 h1:49LKQHk0HdM8AeKjyvkkWxQ3yW9CMvawfj2o9/W36Xg=
+github.com/goliatone/go-auth v0.46.0/go.mod h1:EkoilPfgB9b7ujK5DKfhHGBichISXn6CA/QEVjPGIz0=
 github.com/goliatone/go-composite-fs v0.3.0 h1:dM/iD097b7FWyMVduGpS9HK3Swig7FVNUWfIUs/hp7o=
 github.com/goliatone/go-composite-fs v0.3.0/go.mod h1:soZ1AneoCf50zh28NYag/HozxlvqgvmePsZo2tv1TRk=
 github.com/goliatone/go-crud v0.27.3 h1:IedrrCIGvfw3lLGzTX+wfjmXnmk+Z1wbYIBNxoB9Ze4=
@@ -109,12 +111,12 @@ github.com/goliatone/go-logger v0.10.1 h1:Ir8j/d5nttxRVkjfqYWhPzRSwLpKWhps/l59QG
 github.com/goliatone/go-logger v0.10.1/go.mod h1:hWv7Tj+af3E0vjJIHR52JmmK3jKk6rCKFtvhCC/3jXE=
 github.com/goliatone/go-masker v0.2.0 h1:M+Xx+AVJqTpNCQNPrPgVL6ft7oao5oT+/jQ+G8XCYVg=
 github.com/goliatone/go-masker v0.2.0/go.mod h1:n+AV93IO1rNI35kjbjfV1gMkjuIOSDVEzfhABTlCf4U=
-github.com/goliatone/go-persistence-bun v0.17.1 h1:t4RFp2g7CFxYSWtOWYXgu8bpedEgDEVV+FC8MBntTSY=
-github.com/goliatone/go-persistence-bun v0.17.1/go.mod h1:OMgptAviubbi+0du7cMeqOEFLCDVDVUHwhmClB/Z5F4=
+github.com/goliatone/go-persistence-bun v0.18.0 h1:CA1L30vOSWGerMvYNt3dvk7Y0oAf+VyyeBglcfn6lzk=
+github.com/goliatone/go-persistence-bun v0.18.0/go.mod h1:fIab7ccAN0KD8E1+skorsxeCT8kFZZ4YbaK8ptwYZck=
 github.com/goliatone/go-print v0.4.1 h1:rRcmZOWd27gq25Ays0nRu09tAH6wgTdfshE4rPpNYNY=
 github.com/goliatone/go-print v0.4.1/go.mod h1:hx13/Im2TeOYwwBwj/ImfjneDQ0MyN0ybfrgHripAus=
-github.com/goliatone/go-repository-bun v0.16.2 h1:tZ6NOI7iJoDvgpTCJtUDyG/kwgMPDnMao9ascQPOdqw=
-github.com/goliatone/go-repository-bun v0.16.2/go.mod h1:tCjJI6WF6wgpFMMUT9jxgEtuzXFde3MJ2WCLtBBglRA=
+github.com/goliatone/go-repository-bun v0.18.1 h1:B6lLFYwaDDvyKz3hZinh5oL4mTVm3M9SWjSENZUC5vA=
+github.com/goliatone/go-repository-bun v0.18.1/go.mod h1:CfvHhWmpwFzq23FdyzB2zsdB6lOZz9yPVuSJ82KTXyc=
 github.com/goliatone/go-router v0.65.3 h1:VF2kxutK3wsFhn12PelW75DiRjCgqx30jLxBgWK0saU=
 github.com/goliatone/go-router v0.65.3/go.mod h1:mjpCLv05I0hvcyZHS8EVzNiMpztCqwHwXhg5WCp9xnU=
 github.com/goliatone/go-slug v0.1.0 h1:0APBcu2X9MWF2t6X3LN55XfQ47zf4FUzDmXYJ1YraAk=

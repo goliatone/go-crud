@@ -59,8 +59,8 @@ github.com/goliatone/go-errors v0.12.0 h1:FI3FHJe+sogfD+MZJqx8OVGDJqav5PNq1xi1UA
 github.com/goliatone/go-errors v0.12.0/go.mod h1:LvR8nteHvrUTbS6N7Gm/2of9yRyyLoxIB4VFPk+wkVU=
 github.com/goliatone/go-masker v0.2.0 h1:M+Xx+AVJqTpNCQNPrPgVL6ft7oao5oT+/jQ+G8XCYVg=
 github.com/goliatone/go-masker v0.2.0/go.mod h1:n+AV93IO1rNI35kjbjfV1gMkjuIOSDVEzfhABTlCf4U=
-github.com/goliatone/go-repository-bun v0.16.2 h1:tZ6NOI7iJoDvgpTCJtUDyG/kwgMPDnMao9ascQPOdqw=
-github.com/goliatone/go-repository-bun v0.16.2/go.mod h1:tCjJI6WF6wgpFMMUT9jxgEtuzXFde3MJ2WCLtBBglRA=
+github.com/goliatone/go-repository-bun v0.18.1 h1:B6lLFYwaDDvyKz3hZinh5oL4mTVm3M9SWjSENZUC5vA=
+github.com/goliatone/go-repository-bun v0.18.1/go.mod h1:CfvHhWmpwFzq23FdyzB2zsdB6lOZz9yPVuSJ82KTXyc=
 github.com/goliatone/go-router v0.65.3 h1:VF2kxutK3wsFhn12PelW75DiRjCgqx30jLxBgWK0saU=
 github.com/goliatone/go-router v0.65.3/go.mod h1:mjpCLv05I0hvcyZHS8EVzNiMpztCqwHwXhg5WCp9xnU=
 github.com/goodsign/monday v1.0.2 h1:k8kRMkCRVfCTWOU4dRfRgneQsWlB1+mJd3MxG0lGLzQ=

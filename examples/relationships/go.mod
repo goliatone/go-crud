@@ -5,7 +5,7 @@ go 1.26.0
 require (
 	github.com/gofiber/fiber/v3 v3.6.1
 	github.com/goliatone/go-crud v0.27.3
-	github.com/goliatone/go-repository-bun v0.16.2
+	github.com/goliatone/go-repository-bun v0.18.1
 	github.com/goliatone/go-router v0.65.3
 	github.com/google/uuid v1.6.0
 	github.com/mattn/go-sqlite3 v1.14.34
